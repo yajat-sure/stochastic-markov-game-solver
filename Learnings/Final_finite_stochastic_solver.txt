@@ -1,0 +1,31 @@
+Let use first define what our whole project is based to solve.
+
+We are finding optimal nash equilibrium in finit horizion zero sum stochastic games,ie
+
+More specifically:
+there are   n players
+            states:s[]
+            actions for each state j and each player i: aji[], ie a[][][]
+            probabilities in transition: consider a set A of actions are played by all players in states s, pss'(a).
+            rewards: ri(s,a,s') is given to player i if at state s action a is played and it changes to state s'.
+            Zero Sum cond: summation ri=0.
+            Discount factor Y between 0 and 1 both inclusive.
+
+            Optimization: Each player wants to maximize his Expected return.
+
+now there can be many nash equilibrias but our focus will be in finding and implementing any one.
+***NOTE for n=2 players, its solved using LP's and LP duality and uniqueness of one kind of ans is also ensured but in general the case is different and we'll seperately solve for n=2 and n>2 cases.
+With n=2 being exactly similar to as zero sum game.
+
+now let us solve,assueme we build a soln funcn that solves horizon/time =1 case, ie we are given initial state and we solved and outputed its nash eq.
+
+now we'll build reccurence between t=i and t=i+1 where we wants to solve t=K.
+
+we'll just replace each rj(s,a,s') with rj(s,a,s')+Y*expected return to j(s',i+1) and solve this with funcn of horizon=1.
+
+
+Hence we are just required to solve one step optimization.
+Now Nash Equilibrium Exist, its prove is followed by Kakutani fixed point thrm and general ivt in R^n as i see them.
+
+Horizon = 1 case is solved in next text.
+

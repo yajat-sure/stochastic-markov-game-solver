@@ -1,0 +1,36 @@
+KONIG's thrm
+
+For a barpitite graph G=(V,E)
+
+size of max matching in G equals the size of minimum vertex cover in G
+
+
+Matching is set of pairwise disjoint edges and vertex cover is set of vertices that can cover all its edges.
+
+(useless with duality)size of any vertex cover >= size of any matching {OBVIOUS,each edge contibutes atleast 1 vertex}
+
+We'll just write Linear programs for finding size of max matching and min vertex cover and prove they are dual of each other, from that strong duality would prove KONIG's.
+
+define A to be its vertex edge matching matrix with V*E be its size.
+
+for matching assign each edge ei being 0 iff edge i doesnt belong in matching else 1.
+for vetex cover assign each vertex vi being 1 iff vertex is part of cover else 0.
+
+now note condn for matching and vetex cover tells us that
+
+Ae <= 1;  // each vertex atmost once.
+
+A'v>=1;  // each edge comes atleast once.
+
+for max matching we want to maximize 1'e and min cover minimize 1'v
+
+
+thats exact behaviour of duals.
+
+now replace cond of belonging to 0 and 1 with e>=0 and v>=0 and notice e<=1 and v<=1 is automatically satisfied.
+
+this makes our linear program working and strong duality holds, notice that after optimization either ei=0 or 1 and same for vi eventhough we made condn for it being in [0.1] 
+becoz Because the graph is bipartite, its incidence matrix is totally unimodular (every square submatrix has determinant in
+{−1,0,+1}).
+
+can be proved using camers rule and inducn also but logic fits.

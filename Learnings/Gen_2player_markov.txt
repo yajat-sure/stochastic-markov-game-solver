@@ -1,0 +1,3 @@
+****NOTE
+My soln of 2 player zero sum game can be generalized for state and time dependent game, we just inputs a lot of stuff and make a funcn where we input current rewards and current action and payoff matrix and use that for lp's.
+that would give optimal nash eq. trategies

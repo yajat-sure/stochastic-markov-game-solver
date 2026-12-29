@@ -1,0 +1,18 @@
+I got to know one very beautiful result.
+
+When a markov chain is irreducible, then obviously it reccurent and there exists unique ws at infinite which is basically P(probability matrix in markov chain)'s eigenvector for eigenvalue 1, and summation wsi=1.
+
+Then Expected time to return to state i starting from state i is 1/wsi.{Proof follows from Strong markov and defn of expectation}.
+
+
+Now one way to find ws is we can solve n eqns.
+
+** There is also one result if P is double stochastic ie sum of each row as well as COLOUMN is 1 then wi=1/n always.
+{thats just ezz to verify}
+
+Note we can always try to construct ws by logic that works and uniqueness proved by Caley(ezzz) ticks our job.
+
+** i have one more result, when Pij=1/(numj connected to i), then wi=degree(i)/(2*edges) this works.
+in short consider undirected graph where from index i its equal probability to go to its neighbours then this works.
+
+

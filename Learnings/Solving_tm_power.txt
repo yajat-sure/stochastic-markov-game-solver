@@ -1,0 +1,10 @@
+Let P=transition matrix n*n where pij is probability that states undergoes transition from state i to j.
+
+not if initial probability distribution is W(1*n) then next is WP(obv).
+now we can find in general pi(k moves) by WP^k and now there are some ways.
+
+1st way we notice some pattern or decomposes P into A+B*I where A^l=A something like that and use binomial.
+
+2nd way in general, treat this like recurrence where our charaterstic eqn is charaterstic polynomial of matrix.
+** Note they are same as per defn of Eigenvalue and charactterstic polynomial. Our job is to exploit it.
+** Note Caley-Hamilton is main thrm for prove.

@@ -1,0 +1,60 @@
+First we are going to define Zero Sum games as our discussion would totally be reffering to them and our main purpose is to solve them.
+
+there are two players Alice and Bob with m and n strategies respectively
+
+we define Payout matrix C m*n with cij=amount/point alice wins when they play strategy i and j.
+
+Pure Nash Eq: pair of strategies (i,j) where no player have any incentive to deviate from either i to i' or j to j'.
+
+Now see i and j are deterministic strategies where we pre determined that alice will pay strategy i and Bob will play strategy j for sure.
+
+But its possible that optimal way of playing requires Probabilistic strategies where there is xi probability that Alice will play strategy i, she like designed an engine or assigned cards and put them in bag or somethig like that.
+
+similarly bob is doing same creating his own y strategy of probabilities.
+
+Now Mixed Nash Eq: pair of Probabilistic strat (X,Y) where neither player have incentive to switch to an Deterministic strat.
+
+*** Note in this defn we used Deterministc strat rather prob. as this defn would in directly imply all prob. Prove is easy to follow. see the weigheted sum and in inequality see min or max and yeah boom its done.
+
+
+{
+    Now we have minmax theorem that tells us existence of strategies X' and Y' and number w' such that
+
+    for every strat X and Y
+
+    (X't)CY >= w'
+
+    and w' >= (Xt)CY' and w' is such maximum and minimum number respectively.
+
+    Now in small Words it just means max(min(XTCY)) = min(max(XTCY)). with acc set.
+
+    Now see similar to what we did with mixed Nash eq, this constraints are equivalent as instead of for every strat X and Y, instead of every DET strat X and Y and same follows,  
+
+    
+    Now we'll write Linear prpgrams for both cases and proof that they are equal using prev knowledge.
+
+
+    conside m variables of X' and variable w' together as set of variabele where
+
+    Main funcn is w'
+
+    and our constraints are
+
+    X' >= 0
+    summation X' = 1.
+    X't * C * ej - w'I >=0.  where ej are deterministic strat.
+    
+    Now let me write this in canonical form in which we proved strong duality using mechanics.
+
+    just replace w'=w+' - w-'. and now every m+2 variables we made our non negative.
+
+    now notice m+2 variable and n+2 condns(equality is 2 inequalities) and when we write they are dual of each other hence there answer must be same **answer exists logically.
+
+    Hence proved minmax
+}
+
+Now using minmax its obvious Every zero game has soln and its basically soln to lp's written in proof of minmax.
+
+
+    
+

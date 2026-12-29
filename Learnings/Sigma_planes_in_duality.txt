@@ -1,0 +1,9 @@
+you know we can assume gravity as n vector force in n dimension and hyperplanes in n dimension.
+
+just by assumption that an hyperplane always have normal on object in dirction perpendicular to them, we can prove many crazy facts.
+
+like strong duality, think of it as an excersice
+
+but an extension to n variable just becoz it works for n=1,2,3 is wrong, for ex take browninans integrals
+
+Nevertheless Proof like this is initself very charming.

@@ -1,0 +1,16 @@
+cat << 'EOF' > .gitignore
+# Compiled executables
+a.out
+*.out
+*.exe
+*.o
+stochastic_solver
+game_templates_solver
+zero_sum_solver
+clique_dp
+
+# macOS & editor files
+.DS_Store
+.vscode/
+.idea/
+EOF
