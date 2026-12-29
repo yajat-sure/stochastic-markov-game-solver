@@ -142,9 +142,12 @@ State 0 (Low Stakes) -> Expected winning of player 1 under optimal play: 2.37961
 
 ---
 
-## Roadmap
+## References
 
-* [ ] **Infinite-horizon discounted Markov games** via Shapley value iteration ($\gamma < 1$)
-* [ ] **$n$-player ($n > 2$) one-step Nash equilibrium solver** (completing `Final_Solving_one_step_stochastic.txt`)
-* [ ] **Discrete-time LQR solver** based on the Riccati recursion (`LQP problems.png`)
-* [ ] **File-based game loading (JSON/TXT)** for large custom Markov games
+1. **MIT OpenCourseWare – 18.200: Principles of Discrete Applied Mathematics (2024)** — Lectures 12, 13 and 14. [Course Website](https://ocw.mit.edu/courses/18-200-principles-of-discrete-applied-mathematics-spring-2024/)
+
+2. **Prashanth L. A. – Lectures on Reinforcement Learning Theory (IIT Madras)** — All three chapters. [Online Notes](https://www.cse.iitm.ac.in/~prashla/notes/rlbook/index.html)
+
+3. **Richard Weber – Markov Chains (University of Cambridge, 2011).** [Lecture Notes (PDF)](https://www.dpmms.cam.ac.uk/~rrw1/markov/M.pdf)
+
+4. **ChatGPT** — Occasionally consulted for definitions and conceptual clarifications.
